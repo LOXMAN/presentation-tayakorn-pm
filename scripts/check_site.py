@@ -32,10 +32,10 @@ ALLOWED = {
     'assets/images/07-orca-bot-team.jpg',
     'assets/images/08-fde-onsite.jpg',
     'assets/images/09-my-goals.jpg',
-    'assets/tayakorn-srisoem-pm-khaojai-it-resume.pdf',
+    'assets/tayakorn-srisoem-pm-resume.pdf',
     'scripts/check_site.py',
 }
-KNOWN_EXTERNAL_RELATIVE = ['../landing/site/index.html']
+KNOWN_EXTERNAL_RELATIVE = []
 MACHINE_PATH = re.compile(r'/(?:Users|home)/|[A-Za-z]:\\|file:' + '/' * 2)
 
 
