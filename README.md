@@ -16,7 +16,7 @@ branch `main` ถูกป้องกัน รับการแก้ไข�
 | `assets/images/` | สำเนาภาพประกอบสไลด์ 9 ไฟล์ |
 | `assets/fonts/` | ฟอนต์ Google Sans, IBM Plex Sans Thai และไฟล์ `OFL-*.txt` |
 | `assets/favicon.svg` | ไอคอนแท็บ browser สี navy และส้ม อ้างจาก `<link rel="icon">` ใน `index.html` |
-| `assets/tayakorn-srisoem-pm-khaojai-it-resume.pdf` | ไฟล์ resume ฉบับ PDF |
+| `assets/tayakorn-srisoem-pm-resume.pdf` | ไฟล์ resume ฉบับ PDF |
 | `scripts/check_site.py` | สคริปต์ตรวจสอบโครงสร้างไฟล์และหน้าเว็บ |
 | `.nojekyll` | ปิดการ build ด้วย Jekyll บน GitHub Pages |
 | `LICENSE` | สัญญาอนุญาตเนื้อหา CC BY-NC 4.0 |

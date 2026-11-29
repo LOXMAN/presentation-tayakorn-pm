@@ -12,7 +12,7 @@ repo นี้เก็บ presentation HTML ไฟล์เดียวสำ�
 | `assets/images/` | สำเนาภาพประกอบสไลด์ 9 ไฟล์ |
 | `assets/fonts/` | ฟอนต์ Google Sans, IBM Plex Sans Thai และใบอนุญาต `OFL-*.txt` |
 | `assets/favicon.svg` | ไอคอนแท็บ browser สี navy และส้ม อ้างจาก `<link rel="icon">` ใน `index.html` |
-| `assets/tayakorn-srisoem-pm-khaojai-it-resume.pdf` | ไฟล์ resume ฉบับ PDF |
+| `assets/tayakorn-srisoem-pm-resume.pdf` | ไฟล์ resume ฉบับ PDF |
 | `scripts/check_site.py` | ตัวตรวจโครงสร้างและรายการไฟล์ `ALLOWED` |
 | `.nojekyll` | สั่ง GitHub Pages ข้าม Jekyll เพื่อเสิร์ฟ static HTML ตรง ๆ |
 | `LICENSE`, `README.md` | สัญญาอนุญาต CC BY-NC 4.0 และเอกสารแนะนำ repo |
