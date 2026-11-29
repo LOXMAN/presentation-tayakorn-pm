@@ -6,6 +6,8 @@ Single-file HTML presentation for a Project Manager application by Tayakorn Sris
 
 เว็บจริง: https://loxman.github.io/presentation-tayakorn-pm/
 
+branch `main` ถูกป้องกัน รับการแก้ไขผ่าน pull request จาก `develop` เท่านั้น (ขั้นตอนอยู่ใน `AGENTS.md` หัวข้อ 6)
+
 ## โครงสร้างไฟล์
 
 | พาธ | หน้าที่ |

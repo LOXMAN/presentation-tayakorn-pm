@@ -63,5 +63,8 @@ exiftool -all= -overwrite_original assets/images/<ไฟล์ใหม่>.jpg
 1. แตก branch `feature/<เรื่อง>` จาก `develop` (เช่น แก้ข้อความหน้า 11 ให้แตกเป็น `feature/edit-slide-11`)
 2. แก้ไข `index.html` (และไฟล์ใน `assets/` หากเปลี่ยนภาพ) แล้วรัน `python3 scripts/check_site.py` ให้ผ่าน
 3. ระบุไฟล์ที่ต้องการ commit ด้วย `git add <ไฟล์>` เสมอ ห้ามใช้ `git add .`
-4. merge `feature/<เรื่อง>` เข้า `develop` หลังตรวจผ่าน
-5. การ merge `develop` เข้า `main` และ `git push` ทำเฉพาะเมื่อเจ้าของ repo สั่งเท่านั้น ห้าม push หรือ force-push เอง
+4. merge `feature/<เรื่อง>` เข้า `develop` หลัง `python3 scripts/check_site.py` ผ่าน แล้ว push `develop`
+5. เปิด pull request จาก `develop` เข้า `main` เท่านั้น ห้ามเปิดจาก branch อื่น
+6. merge pull request เข้า `main` เมื่อเจ้าของ repo สั่งเท่านั้น เว็บจริงจะอัปเดตทันทีที่ `main` เปลี่ยน
+
+branch `main` ถูกป้องกันบน GitHub: push ตรงเข้า `main` จะถูกปฏิเสธ (รวมถึงเจ้าของ repo) ต้องเข้าผ่าน pull request เท่านั้น ห้าม force push ห้ามลบ branch `main` และห้ามพยายามปิดหรือแก้ค่าการป้องกัน · GitHub บังคับไม่ได้ว่า pull request ต้องมาจาก `develop` ข้อ 5 จึงเป็นกติกาที่ agent ต้องทำเอง
