@@ -251,7 +251,7 @@
     }
 
     .chrome-owner {
-      font-weight: 700;
+      font-weight: 500;
       color: var(--color-navy);
     }
 
@@ -321,7 +321,7 @@
     }
 
     .footer-author {
-      font-weight: 600;
+      font-weight: 500;
       color: var(--color-navy);
       white-space: nowrap;
     }
@@ -348,7 +348,7 @@
     .slide-num {
       font-family: var(--font-body);
       font-variant-numeric: tabular-nums;
-      font-weight: 600;
+      font-weight: 500;
       color: var(--color-slate-600);
       white-space: nowrap;
     }
@@ -1284,6 +1284,7 @@
       font-weight: 600;
       line-height: 1.45;
       color: var(--text-on-navy);
+      text-wrap: balance;
     }
 
     .closing-contact-box {
@@ -1298,8 +1299,9 @@
 
     .closing-name {
       font-family: var(--font-display);
-      font-size: 30px;
-      font-weight: 700;
+      font-size: 36px;
+      font-weight: 600;
+      line-height: 1.3;
       color: var(--color-navy);
     }
 
@@ -1855,8 +1857,8 @@
     .s08-stat-heading {
       font-family: var(--font-display);
       font-size: 36px;
-      font-weight: 700;
-      line-height: 1.25;
+      font-weight: 600;
+      line-height: 1.3;
       color: var(--text-on-navy);
     }
 
@@ -1952,7 +1954,7 @@
 
     .s08-thumb-title {
       font-family: var(--font-display);
-      font-size: 18px;
+      font-size: 20px;
       font-weight: 600;
       color: var(--color-navy);
       white-space: nowrap;
@@ -1965,7 +1967,7 @@
     }
 
     .img-zoom-card--compact .img-zoom-badge {
-      font-size: 16px;
+      font-size: 20px;
       padding: 6px 12px;
       right: 8px;
       bottom: 8px;
@@ -2055,9 +2057,9 @@
     .story-col--even .story-text--lead { font-size: 33px; line-height: 1.5; }
 
     .story-col--2 .story-card { padding: 46px 36px 40px; gap: 18px; }
-    .story-col--2 .box-heading { font-size: 40px; }
+    .story-col--2 .box-heading { font-size: 36px; font-weight: 600; line-height: 1.3; }
     .story-col--2 .compare-text,
-    .story-col--2 .story-card--top .compare-text { font-size: 31px; line-height: 1.55; }
+    .story-col--2 .story-card--top .compare-text { font-size: 32px; font-weight: 400; line-height: 1.55; }
     .story-col--2 .story-card--top .compare-text { color: var(--text-on-navy); }
 
     .story-col--days .story-card { padding: 22px 34px; gap: 10px; }
@@ -2084,12 +2086,12 @@
     .s08-body-text { font-size: 26px; line-height: 1.5; }
     .s08-mini-card { padding: 22px 24px; gap: 8px; }
 
-    /* S03: one type size per period so each detail panel ends safely above footer across WebKit/Chromium/iOS */
-    .timeline-item:nth-child(1) .timeline-list { font-size: 21.5px; line-height: 1.44; gap: 6px; }
-    .timeline-item:nth-child(2) .timeline-list { font-size: 21.5px; line-height: 1.42; gap: 6px; }
-    .timeline-item:nth-child(3) .timeline-list { font-size: 23px; line-height: 1.44; gap: 6px; }
-    .timeline-item:nth-child(4) .timeline-list { font-size: 23px; line-height: 1.44; gap: 6px; }
-    .timeline-item:nth-child(5) .timeline-list { font-size: 25px; line-height: 1.44; gap: 6px; }
+    /* S03: unified 20px / 1.38 across all 5 periods per design-spec */
+    .timeline-item:nth-child(1) .timeline-list { font-size: 20px; line-height: 1.38; gap: 6px; }
+    .timeline-item:nth-child(2) .timeline-list { font-size: 20px; line-height: 1.38; gap: 6px; }
+    .timeline-item:nth-child(3) .timeline-list { font-size: 20px; line-height: 1.38; gap: 6px; }
+    .timeline-item:nth-child(4) .timeline-list { font-size: 20px; line-height: 1.38; gap: 6px; }
+    .timeline-item:nth-child(5) .timeline-list { font-size: 20px; line-height: 1.38; gap: 6px; }
 
     /* S07 & S10: show the whole illustration (no side crop); column wide enough to keep the letterbox < 80px */
     .story-split--full-art { grid-template-columns: minmax(0, 1fr) 944px; }
@@ -2108,16 +2110,16 @@
 
     .timeline-summary { grid-template-columns: 364px 1fr 34px; padding: 10px 14px; gap: 10px; }
     .timeline-left { gap: 8px; }
-    .timeline-year { font-size: 25px; line-height: 1.4; }
-    .timeline-role { font-size: 27px; line-height: 1.4; }
+    .timeline-year { font-size: 20px; font-weight: 400; line-height: 1.4; }
+    .timeline-role { font-size: 23px; font-weight: 600; line-height: 1.4; }
     .timeline-org { font-size: 22px; }
     .timeline-panel { padding-top: 22px; }
 
     .story-col:not(.story-col--2):not(.story-col--days) { justify-content: flex-start; gap: 14px; }
     .story-col--journey .story-card, .story-col--even .story-card { padding: 24px 32px; gap: 10px; }
-    .story-col--journey .story-text, .story-col--even .story-text { font-size: 37px; line-height: 1.68; }
-    .story-col--journey .story-text--lead, .story-col--even .story-text--lead { font-size: 38px; }
-    .slide[data-slide="5"] .story-col .story-text { font-size: 33px; line-height: 1.6; }
+    .story-col--journey .story-text, .story-col--even .story-text { font-size: 32px; font-weight: 400; line-height: 1.55; }
+    .story-col--journey .story-text--lead, .story-col--even .story-text--lead { font-family: var(--font-body); font-size: 32px; font-weight: 400; line-height: 1.55; }
+    .slide[data-slide="5"] .story-col .story-text { font-size: 32px; font-weight: 400; line-height: 1.55; }
 
     .process-flow--3 .process-card { padding: 30px 28px 26px; gap: 18px; }
     .process-flow--3 .process-desc { font-size: 36px; line-height: 1.78; }
@@ -2129,13 +2131,15 @@
     .story-col--2 { justify-content: flex-start; gap: 10px; }
     .story-col--2 .story-card { padding: 28px 32px; gap: 16px; }
     .story-col--2 .compare-text,
-    .story-col--2 .story-card--top .compare-text { font-size: 34px; line-height: 1.63; }
+    .story-col--2 .story-card--top .compare-text { font-size: 32px; font-weight: 400; line-height: 1.55; }
 
     .s08-left { justify-content: flex-start; gap: 14px; }
     .s08-hero-box, .s08-left .story-card { padding: 22px 28px; gap: 12px; }
     .s08-hero-box { padding-block: 19px; }
     .s08-body-text { font-size: 30px; line-height: 1.55; }
-    .s08-hero-box .s08-body-text { font-size: 29px; }
+    .s08-hero-box .s08-body-text,
+    .s08-left .story-card .s08-body-text,
+    .s08-mini-card:not(.s08-mini-card--top) .s08-body-text { font-size: 30px; font-weight: 500; line-height: 1.5; }
     .s08-subgrid { grid-template-columns: 1.5fr 1fr; }
     .s08-mini-card { padding: 20px 22px; }
 
@@ -2146,19 +2150,20 @@
     /* R6: S02 role summary + team box, S10 goals (P3 fix: ensure S02 fits safely above footer in WebKit/iOS) */
     .snapshot-summary--roles { display: flex; align-items: center; gap: 26px; padding: 10px 26px; }
     .snapshot-total { flex: 0 0 auto; padding-right: 26px; border-right: 2px solid var(--color-slate-300); font-size: 32px; font-weight: 700; }
-    .snapshot-roles { list-style: none; display: flex; flex-direction: column; font-size: 24px; line-height: 1.42; font-weight: 400; }
-    .snapshot-role { display: flex; gap: 16px; }
+    .snapshot-roles { list-style: none; display: flex; flex-direction: column; flex: 1; min-width: 0; font-size: 24px; line-height: 1.42; font-weight: 400; }
+    .snapshot-role { display: flex; gap: 16px; text-wrap: wrap; }
     .snapshot-role-name { flex: 0 0 132px; font-weight: 700; }
+    .snapshot-role span:not(.snapshot-role-name) { font-family: var(--font-body); font-size: 24px; font-weight: 400; line-height: 1.42; }
     .snapshot-col:first-child .snapshot-card { padding: 16px 26px; gap: 6px; }
-    .snapshot-col:first-child .snapshot-heading { font-size: 30px; }
+    .snapshot-col:first-child .snapshot-heading { font-size: 36px; line-height: 1.3; }
     .snapshot-col:first-child .snapshot-list { font-size: 25.5px; line-height: 1.38; gap: 6px; }
     .snapshot-col + .snapshot-col .snapshot-card { padding: 16px 26px; gap: 8px; }
-    .snapshot-col + .snapshot-col .snapshot-heading { font-size: 30px; }
+    .snapshot-col + .snapshot-col .snapshot-heading { font-size: 36px; line-height: 1.3; }
     .snapshot-col + .snapshot-col .snapshot-kv { gap: 6px; }
     .snapshot-col + .snapshot-col .snapshot-text,
     .snapshot-col + .snapshot-col .snapshot-kv-item { font-size: 27.5px; line-height: 1.48; }
     .snapshot-col:first-child .snapshot-card--team { background: var(--color-top-accent-soft); border: 3px solid var(--color-top-accent); padding: 16px 26px; gap: 8px; }
-    .snapshot-card--team .badge--top { font-size: 24px; }
+    .snapshot-card--team .badge--top { font-size: 20px; font-weight: 700; }
     .snapshot-quote { font-family: var(--font-display); font-size: 27px; font-weight: 700; line-height: 1.42; color: var(--color-navy); }
     .snapshot-frame { font-family: var(--font-body); font-size: 22px; line-height: 1.38; color: var(--color-navy); padding-top: 8px; border-top: 1px solid var(--color-top-accent-border); }
     .story-col--goals .box-heading { font-family: var(--font-display); font-size: 36px; font-weight: 600; line-height: 1.3; }
@@ -2167,6 +2172,7 @@
     .story-col--goals .story-card { padding-block: 27px; gap: 8px; }
     .story-col--goals .story-text { font-size: 32px; font-weight: 400; line-height: 1.55; }
     .slide[data-slide="9"] .story-col--even .story-text { font-size: 32px; font-weight: 400; line-height: 1.55; }
+    .slide[data-slide="11"] .slide-title { font-size: 80px; font-weight: 600; line-height: 1.2; }
   </style>
   <style id="dynamic-scale"></style>
 </head>
@@ -2280,7 +2286,7 @@
                 <article class="snapshot-card snapshot-card--team">
                   <span class="badge badge--top">แนวทางการทำงานร่วมกับทีม</span>
                   <p class="snapshot-quote">เล่นเป็นเล่น จริงจังเป็นจริงจัง ไม่ปล่อยอะไรง่ายๆ วางแนวทางแก้ปัญหาให้ทีมทำงานง่ายขึ้น เร็วขึ้น และส่งมอบตามแผน</p>
-                  <p class="snapshot-frame"><span class="snapshot-kv-label">กรอบงาน:</span> Agile (Scrum), Waterfall และแบบผสม พร้อมจัดทำ WBS <span class="nowrap">ประเมินความเสี่ยง</span> และคุม UAT</p>
+                  <p class="snapshot-frame"><span class="snapshot-kv-label">กรอบงาน:</span> Agile (Scrum), Waterfall และแบบผสม พร้อมจัดทำ WBS <span class="nowrap">ประเมินความเสี่ยง และคุม UAT</span></p>
                 </article>
               </div>
 
@@ -2715,7 +2721,7 @@
                 <article class="story-card">
                   <span class="badge">ก่อน</span>
                   <h2 class="box-heading">เชื่อรายงานโดยไม่ตรวจงานจริง</h2>
-                  <p class="compare-text">ผมเชื่อรายงานโดยไม่ตรวจและไว้ใจทีมเพราะเคยเห็นฝีมือกันมาก่อน แต่คนเราเปลี่ยนแปลงได้ ปัญหาจึงมาเกิดวันรวมเล่มจากหลายทีม ทั้งเอกสารของแต่ละระบบที่ไม่สอดคล้องกัน การออกแบบที่ไม่จบกระบวนการ และความเข้าใจผิด ตอนนั้นแก้ไม่ทันแล้ว จึงส่งไปก่อนและยอมรับกับลูกค้า</p>
+                  <p class="compare-text">ผมเชื่อรายงานโดยไม่ตรวจและไว้ใจทีมเพราะเคยเห็นฝีมือกันมาก่อน แต่คนเราเปลี่ยนแปลงได้ ปัญหาจึงมาเกิดวันรวมเล่มจากหลายทีม ทั้งเอกสารของแต่ละระบบที่ไม่สอดคล้องกัน การออกแบบที่ไม่จบกระบวนการ และความเข้าใจผิด ตอนนั้นแก้ไม่ทันแล้ว จึงส่งไปก่อน<span class="nowrap">และยอมรับกับลูกค้า</span></p>
                 </article>
 
                 <article class="story-card story-card--top">
@@ -2766,7 +2772,7 @@
                 <article class="story-card">
                   <span class="badge">มุมมองและการพาทีมใช้งานจริง</span>
                   <p class="s08-body-text">ก่อนมีทีม AI ผมต้องเตรียมเอกสารอย่างน้อย 1 เดือนล่วงหน้า ช่วงแรก AI ก็ใช้เวลานานกว่าจะปรับให้คุ้นมือและทำเอกสารให้อ่านแล้วไม่เหมือน AI ทำ</p>
-                  <p class="s08-body-text">ผมมอง AI เหมือนเด็กใหม่ที่เก่งแต่ไม่รู้บริบทงาน จึงทำให้ดูก่อน เอาตัวอย่างจริงให้วิเคราะห์ ให้ทำงานและเริ่มตรวจทีละจุด รวมถึงให้ AI วางแผนตรวจงานของตัวเองก่อนส่งมาให้ตรวจ และทำให้คนที่ยังไม่เชื่อในทีมเห็นว่ามันช่วยงานได้จริง</p>
+                  <p class="s08-body-text">ผมมอง AI เหมือนเด็กใหม่ที่เก่งแต่ไม่รู้บริบทงาน จึงทำให้ดูก่อน เอาตัวอย่างจริงให้วิเคราะห์ ให้ทำงานและเริ่มตรวจทีละจุด รวมถึงให้ AI วางแผนตรวจงานของตัวเองก่อนส่งมาให้ตรวจ และทำให้คนที่ยังไม่เชื่อในทีมเห็นว่ามัน<span class="nowrap">ช่วยงานได้จริง</span></p>
                 </article>
 
                 <div class="s08-subgrid">
@@ -2776,7 +2782,7 @@
                   </article>
                   <article class="s08-mini-card">
                     <span class="badge">ความปลอดภัยข้อมูล</span>
-                    <p class="s08-body-text">ข้อมูลลูกค้าไม่ถูกส่งเข้า AI สาธารณะ</p>
+                    <p class="s08-body-text">ข้อมูลลูกค้าไม่ถูกส่ง<span class="nowrap">เข้า AI สาธารณะ</span></p>
                   </article>
                 </div>
               </div>
