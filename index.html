@@ -1587,6 +1587,20 @@
       }
     }
 
+    @media (max-height: 640px) {
+      .toc-menu {
+        max-height: calc(100vh - 88px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+        max-height: calc(100dvh - 88px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        -webkit-overflow-scrolling: touch;
+      }
+
+      .toc-item {
+        flex-shrink: 0;
+      }
+    }
+
     /* Deck B Extensions (V4.6 tokens only) */
     .snapshot-summary {
       background: var(--bg-canvas-subtle);
