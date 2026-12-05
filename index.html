@@ -1581,16 +1581,65 @@
       }
     }
 
-    @media (max-width: 640px) {
-      .hud-tag {
-        display: none;
-      }
-    }
-
     @media (max-height: 640px) {
       .toc-menu {
         max-height: calc(100vh - 88px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
         max-height: calc(100dvh - 88px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        -webkit-overflow-scrolling: touch;
+      }
+
+      .toc-item {
+        flex-shrink: 0;
+      }
+    }
+
+    @media (max-width: 389px) {
+      .nav-hud {
+        gap: 4px;
+        padding: 4px;
+      }
+
+      .nav-group {
+        gap: 4px;
+      }
+
+      .nav-btn {
+        padding: 6px 7px;
+        flex-shrink: 0;
+      }
+
+      .nav-page {
+        padding: 0 2px;
+      }
+    }
+
+    @media (max-width: 359px) {
+      .nav-hud {
+        gap: 2px;
+        padding: 3px;
+      }
+
+      .nav-group {
+        gap: 2px;
+      }
+
+      .nav-btn {
+        padding: 6px 3px;
+        font-size: 11px;
+      }
+
+      .nav-page {
+        padding: 0;
+        font-size: 11px;
+      }
+    }
+
+    @media (max-width: 640px) and (orientation: portrait) {
+      .toc-menu {
+        max-height: calc(100vh - 76px - 60px - env(safe-area-inset-bottom, 0px));
+        max-height: calc(100dvh - 76px - 60px - env(safe-area-inset-bottom, 0px));
         overflow-y: auto;
         overscroll-behavior: contain;
         -webkit-overflow-scrolling: touch;
